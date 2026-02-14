@@ -4,20 +4,24 @@
 
 # User Personas 
 
+## Admin User
+
+## Roommate
+
 # Epics
 
-# Household Creation and Management
+## Household Creation and Management
 
-# Expense Tracking & Splitting
+## Expense Tracking & Splitting
  
-# Chore Management
+## Chore Management
 
-# Shared Calendar and Scheduling
+## Shared Calendar and Scheduling
 
-# Messaging (Private & Group)
+## Messaging (Private & Group)
 
-# Notifications & Reminders
+## Notifications & Reminders
 
-# Dashboard & Insights
+## Dashboard & Insights
 
-# Settings & Preferences
+## Settings & Preferences
