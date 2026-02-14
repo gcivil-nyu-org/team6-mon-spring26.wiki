@@ -5,3 +5,19 @@
 # User Personas 
 
 # Epics
+
+# Household Creation and Management
+
+# Expense Tracking & Splitting
+ 
+# Chore Management
+
+# Shared Calendar and Scheduling
+
+# Messaging (Private & Group)
+
+# Notifications & Reminders
+
+# Dashboard & Insights
+
+# Settings & Preferences
