@@ -1,12 +1,6 @@
-Below is the **same exact text** you gave (100% unchanged), just **reformatted** with clean structure and **section divider lines** after each section.
-
----
-
 # High Level Context Diagram
 
 <img width="3000" height="800" alt="hlacv2" src="https://github.com/user-attachments/assets/f374b508-f8f4-40e9-aef9-fd873f6a8318" />
-
----
 
 # User Personas
 
@@ -36,11 +30,7 @@ Below is the **same exact text** you gave (100% unchanged), just **reformatted**
 * Ability to approve, reject, or flag suspicious/duplicate expenses
 * Visibility into household activity log (who changed what and when)
 
----
-
 ## Roommate
-
----
 
 # Epics
 
@@ -58,52 +48,34 @@ Users can register for an account with a username and password. They can log in 
 * As a user, I want to be able to register and log in with an existing Social Account so that login is convenient
 * As a user, I want to set up MFA so that my account is secure
 
----
-
 ## Household Creation and Management
 
-Admin users can create and manage household. General users can join households with other users.
-
----
+Admin users can create and manage a household. General users (roommates) can join households through invites and view other roommates and their profiles.
 
 ## Expense Tracking & Splitting
 
-Users can add, split, and track shared expenses among roommates. The system maintains transparency by calculating balances and recording settlements.
-
----
+Users can add, split, and track shared expenses among roommates.
 
 ## Chore Management
 
 Users can create, assign, and track household tasks. The system ensures fair distribution and accountability of responsibilities.
 
----
-
 ## Shared Calendar and Scheduling
 
 Users can view and manage chores, payments, and events through a shared calendar. This helps roommates stay organized and aware of upcoming deadlines.
 
----
-
 ## Messaging (Private & Group)
 
 Users can communicate through private and group messaging within their household. This supports coordination and discussion directly inside the app.
----
 
 ## Notifications & Reminders
 
 Users receive alerts for upcoming payments, chores, and important updates. Notifications help reduce missed responsibilities and improve organization.
----
 
 ## Dashboard & Insights
 
 Users can view summaries of balances, pending tasks, and recent activity. The dashboard provides a quick overview of household status.
 
----
-
 ## Settings & Preferences
 
 Users can customize account settings, notification preferences, and application behavior. This enhances personalization and overall usability.
----
-
-
-
