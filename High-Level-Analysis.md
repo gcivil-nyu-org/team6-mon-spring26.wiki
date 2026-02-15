@@ -62,7 +62,7 @@ Users can register for an account with a username and password. They can log in 
 
 ## Household Creation and Management
 
-Users can create or join shared households and manage household members. This allows structured collaboration among roommates within a defined group.
+Admin users can create and manage household. General users can join households with other users.
 
 ---
 
