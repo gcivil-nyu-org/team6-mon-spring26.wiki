@@ -58,24 +58,24 @@ Users can add shared expenses and split them evenly or in a custom way amongst r
 
 ## Chore Management
 
-Users can create, assign, and track household tasks. The system ensures fair distribution and accountability of responsibilities.
+Users can create household tasks and assign them to roommates. They can also track the tasks for completion. 
 
 ## Shared Calendar and Scheduling
 
-Users can view and manage chores, payments, and events through a shared calendar. This helps roommates stay organized and aware of upcoming deadlines.
+Users can view and manage chores, payments, and events through a shared calendar that they can all view. It helps users to allocate their time better with other commitments.
 
 ## Messaging (Private & Group)
 
-Users can communicate through private and group messaging within their household. This supports coordination and discussion directly inside the app.
+Users can communicate through private and group messaging within their household. It helps them interact between each other about the chores, payments and other issues.
 
 ## Notifications & Reminders
 
-Users receive alerts for upcoming payments, chores, and important updates. Notifications help reduce missed responsibilities and improve organization.
+Users are notified about any new payments, pending chores and other important updates. 
 
 ## Dashboard & Insights
 
-Users can view summaries of balances, pending tasks, and recent activity. The dashboard provides a quick overview of household status.
+Users can use the dashboard to view a brief summary about all the balances, tasks and pending chores. 
 
 ## Settings & Preferences
 
-Users can customize account settings, notification preferences, and application behavior. This enhances personalization and overall usability.
+Users can use the settings to change their preferences and account settings. It helps in personalisation for all the users.
