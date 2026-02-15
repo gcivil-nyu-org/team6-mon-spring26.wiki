@@ -62,56 +62,48 @@ Users can register for an account with a username and password. They can log in 
 
 ## Household Creation and Management
 
-Enables users to create, join, and manage shared households.
-Allows organizing members and maintaining the overall structure of a shared living group.
+Users can create or join shared households and manage household members. This allows structured collaboration among roommates within a defined group.
 
 ---
 
 ## Expense Tracking & Splitting
 
-Allows roommates to add, split, and manage shared expenses.
-Provides transparency into balances, payments, and financial responsibilities.
+Users can add, split, and track shared expenses among roommates. The system maintains transparency by calculating balances and recording settlements.
 
 ---
 
 ## Chore Management
 
-Manages creation, assignment, and tracking of household tasks.
-Ensures fair distribution of responsibilities and accountability among roommates.
+Users can create, assign, and track household tasks. The system ensures fair distribution and accountability of responsibilities.
 
 ---
 
 ## Shared Calendar and Scheduling
 
-Provides a centralized calendar for chores, payments, and events.
-Helps roommates plan ahead and stay aware of upcoming deadlines.
+Users can view and manage chores, payments, and events through a shared calendar. This helps roommates stay organized and aware of upcoming deadlines.
 
 ---
 
 ## Messaging (Private & Group)
 
-Enables communication between roommates through private and group chats.
-Facilitates coordination, discussion, and conflict resolution within the app.
-
+Users can communicate through private and group messaging within their household. This supports coordination and discussion directly inside the app.
 ---
 
 ## Notifications & Reminders
 
-Sends alerts for upcoming payments, chores, and important updates.
-Helps users stay organized and reduces missed responsibilities.
-
+Users receive alerts for upcoming payments, chores, and important updates. Notifications help reduce missed responsibilities and improve organization.
 ---
 
 ## Dashboard & Insights
 
-Displays summaries of balances, pending chores, and recent activity.
-Provides a quick overview of the household’s financial and task status.
+Users can view summaries of balances, pending tasks, and recent activity. The dashboard provides a quick overview of household status.
 
 ---
 
 ## Settings & Preferences
 
-Allows users to customize account settings, notification preferences, and app behavior.
-Improves usability and personalization for individual users.
-
+Users can customize account settings, notification preferences, and application behavior. This enhances personalization and overall usability.
 ---
+
+
+
