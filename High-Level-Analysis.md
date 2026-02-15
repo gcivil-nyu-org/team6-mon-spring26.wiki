@@ -10,9 +10,18 @@
 
 # Epics
 
-## User & Access Management
-Handles user authentication, account security, and role-based access control.
-Ensures secure login, registration, and proper permission management within households.
+## User & Account Management
+Users can register for an account with a username and password. They can log in to the application using their account and also reset their passwords if they forget their credentials. Users can also create/edit their profile and add a profile picture. Users may also deactivate their account temporarily or permanently delete their account.
+
+* As a new user, I want to register for an account using my email and password so that I can start using the app
+* As an existing user, I want to log in so that I can see my chores and balances
+* As a user, I want to be able to reset my password so that I can change it if I ever forget my credentials
+* As a user, I want to create and maintain a profile so that my roommates know who I am
+* As a user, I want to log out securely so that no one else can access my account on a shared device
+* As a user, I want to deactivate my account so that I can temporarily stop using the app without losing my data
+* As a user, I want to delete my account, so that I can permanently remove my data if needed
+* As a user, I want to be able to register and log in with an existing Social Account so that login is convenient
+* As a user, I want to set up MFA so that my account is secure
 
 ## Household Creation and Management
 Enables users to create, join, and manage shared households.
