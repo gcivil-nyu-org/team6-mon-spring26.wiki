@@ -54,7 +54,7 @@ Admin users can create and manage a household. General users (roommates) can joi
 
 ## Expense Tracking & Splitting
 
-Users can add, split, and track shared expenses among roommates.
+Users can add shared expenses and split them evenly or in a custom way amongst roommates.
 
 ## Chore Management
 
