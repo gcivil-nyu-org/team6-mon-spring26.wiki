@@ -31,7 +31,6 @@
 * Visibility into household activity log (who changed what and when)
 
 ## Roommate
-
 ###Primary Goals, Key Responsibilities, Key Actions in the App
 
 *Join a household via invite link or code
