@@ -31,37 +31,37 @@
 * Visibility into household activity log (who changed what and when)
 
 ## Roommate
-###Primary Goals, Key Responsibilities, Key Actions in the App
+### Primary Goals, Key Responsibilities, Key Actions in the App
 
-*Join a household via invite link or code
-*Manage personal share of expenses accurately and on time
-*Complete assigned chores and maintain fairness
-*Stay informed about household updates and responsibilities
-*Pay assigned expense portions promptly
-*Complete assigned chores by their due dates
-*Keep profile information up to date
-*Participate in household communication and coordination
-*View personal dashboard (balances owed, upcoming chores, deadlines)
-*Add shared expenses 
-*Select split type when adding expenses (equal/custom/percentage)
-*View real-time “who owes whom” summary
-*Mark payments as paid
-*Create, accept, or complete assigned chores
-*Request chore reassignment when unavailable
-*View shared household calendar
-*Participate in group and private chat
-*Upload proof of payment or chore completion (MLP feature)
+* Join a household via invite link or code
+* Manage personal share of expenses accurately and on time
+* Complete assigned chores and maintain fairness
+* Stay informed about household updates and responsibilities
+* Pay assigned expense portions promptly
+* Complete assigned chores by their due dates
+* Keep profile information up to date
+* Participate in household communication and coordination
+* View personal dashboard (balances owed, upcoming chores, deadlines)
+* Add shared expenses 
+* Select split type when adding expenses (equal/custom/percentage)
+* View real-time “who owes whom” summary
+* Mark payments as paid
+* Create, accept, or complete assigned chores
+* Request chore reassignment when unavailable
+* View shared household calendar
+* Participate in group and private chat
+* Upload proof of payment or chore completion (MLP feature)
 
-###Permissions & Controls
+### Permissions & Controls
 
-*View household dashboard (balances, chores, deadlines)
-*Create and edit their own expenses (if allowed by household rules)
-*Mark their own payments as paid
-*Mark assigned chores as in progress or completed
-*Request chore reassignment
-*Send and receive group/private messages
-*View household activity related to their actions
-*Cannot modify household-wide rules or remove other members (Admin-only)
+* View household dashboard (balances, chores, deadlines)
+* Create and edit their own expenses (if allowed by household rules)
+* Mark their own payments as paid
+* Mark assigned chores as in progress or completed
+* Request chore reassignment
+* Send and receive group/private messages
+* View household activity related to their actions
+* Cannot modify household-wide rules or remove other members (Admin-only)
 
 # Epics
 
