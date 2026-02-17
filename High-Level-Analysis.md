@@ -6,62 +6,12 @@
 
 ## Admin User
 
-### Primary Goals, Key Responsibilities, Key Actions in the App
+The Admin User’s primary goal is to create a household and onboard members quickly, then keep chores and expenses organized in a way that feels fair, transparent, and easy to follow. They reduce conflict by setting clear rules, maintaining visibility into balances and responsibilities, and stepping in when disputes happen. In the app, the Admin sets up the household name, defaults, and rules, invites or removes members, approves join requests, and assigns roles. They create chore categories, define recurring schedules, assignments, and rotations, and also configure expense categories, splitting rules, and default payment methods. The Admin regularly reviews the household dashboard to monitor balances, overdue chores, and pending approvals, and resolves issues by editing or voiding incorrect expenses, reassigning chores, and correcting history with a clear reason. They also configure notifications such as overdue reminders, payment nudges, and upcoming deadline alerts. 
+From a permissions perspective, the Admin has full access to household settings and member roles, can create, edit, or delete household-wide chore and expense rules, can override assignments and close or reopen chores, can approve, reject, or flag suspicious or duplicate expenses, and has visibility into the household activity log showing who changed what and when.
 
-* Create a household and onboard members quickly
-* Keep chores and expenses organized, fair, and transparent
-* Reduce conflicts by enforcing clear rules and visibility
-* Household setup, configuration, and governance
-* Member management and role/permission control
-* Creating templates/rules for chores and expenses
-* Create household, set household name, defaults, and rules
-* Invite/remove members, approve join requests, assign roles
-* Create chore categories, recurring schedules, assignments, and rotations
-* Create expense categories, splitting rules, and default payment methods
-* View household dashboard: balances, overdue chores, pending approvals
-* Resolve disputes: edit/void expenses, reassign chores, correct history with reason
-* Configure notifications: overdue reminders, payment nudges, upcoming deadlines
-
-### Permissions & Controls
-
-* Full access to household settings and member roles
-* Ability to create/edit/delete household-wide chores and expense rules
-* Ability to override assignments and close/reopen chores
-* Ability to approve, reject, or flag suspicious/duplicate expenses
-* Visibility into household activity log (who changed what and when)
-
-## Roommate
-### Primary Goals, Key Responsibilities, Key Actions in the App
-
-* Join a household via invite link or code
-* Manage personal share of expenses accurately and on time
-* Complete assigned chores and maintain fairness
-* Stay informed about household updates and responsibilities
-* Pay assigned expense portions promptly
-* Complete assigned chores by their due dates
-* Keep profile information up to date
-* Participate in household communication and coordination
-* View personal dashboard (balances owed, upcoming chores, deadlines)
-* Add shared expenses 
-* Select split type when adding expenses (equal/custom/percentage)
-* View real-time “who owes whom” summary
-* Mark payments as paid
-* Create, accept, or complete assigned chores
-* Request chore reassignment when unavailable
-* View shared household calendar
-* Participate in group and private chat
-* Upload proof of payment or chore completion (MLP feature)
-
-### Permissions & Controls
-
-* View household dashboard (balances, chores, deadlines)
-* Create and edit their own expenses (if allowed by household rules)
-* Mark their own payments as paid
-* Mark assigned chores as in progress or completed
-* Request chore reassignment
-* Send and receive group/private messages
-* View household activity related to their actions
-* Cannot modify household-wide rules or remove other members (Admin-only)
+## Roommates
+The Roommate’s primary goal is to join a household quickly and manage shared living responsibilities without confusion or conflict. They want their share of expenses to be accurate and easy to pay on time, and they want chores to be assigned fairly with clear due dates so everyone contributes equally. In the app, a roommate joins the household through an invite link or code, keeps their profile updated, and regularly checks their personal dashboard to see balances owed, upcoming chores, and deadlines. They contribute to household finances by adding shared expenses when needed, choosing the split type (equal, custom, or percentage), viewing the real-time “who owes whom” summary, and marking payments as paid. On the chores side, they create or accept assigned chores, update progress, complete chores by due dates, and request reassignment if they are unavailable. They stay coordinated through group and private chat, and may optionally upload proof of payment or chore completion as a future enhancement. 
+In terms of permissions, roommates can view the household dashboard, manage their own expenses if allowed by household rules, mark their own payments as paid, update the status of chores assigned to them, request chore reassignment, and send or receive messages, but they cannot change household-wide rules, manage member roles, or remove other members, as those controls are reserved for the Admin.
 
 # Epics
 
