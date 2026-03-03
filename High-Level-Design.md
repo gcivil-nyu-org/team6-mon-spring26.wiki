@@ -1,2 +1,3 @@
 # Household Creation and Management
-<img width="1082" height="1520" alt="Household_Creation" src="https://github.com/user-attachments/assets/c749f087-afdf-40c7-b180-6026c4f29d3c" />
+<img width="961" height="2090" alt="Household_M" src="https://github.com/user-attachments/assets/ef8b57b8-03ea-4a6e-a3f8-c451e056db2c" />
+
