@@ -12,13 +12,16 @@
 
 ## What Went Well:
 
-- Covered good ground on the Expense Tracking Epic
+- Covered good ground on the Expense Tracking Epic.
+- Added Pre-Commit hooks to protect against Travis builds failing due to formatting issues.
+- Stand-ups were under 15 minutes, used chats to streamline communication.
 
 ## What Was Bad:
 
-- 3/5 team members had mid-terms, progress was slow
+- 3/5 team members had mid-terms, progress was slow.
 - Travis running out of credits, halted the CI flow. PRs could not be merged causing merge conflicts down the line.
 
-## Ideas:
-
 ## To-Do Next Sprint:
+
+- Refactor folder structure as codebase is getting bloated and messy.
+- Sort out ZenHub milestone glitch
